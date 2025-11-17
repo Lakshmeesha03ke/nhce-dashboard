@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Energy Monitor</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f6f6f6;
+            padding: 20px;
+        }
+        .card {
+            width: 350px;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        .value {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Smart Energy Monitoring Dashboard</h2>
+
+    <div class="card">
+        <p class="value">⚡ Power: <span id="power">--</span> W</p>
+        <p class="value">🔌 Voltage: <span id="voltage">--</span> V</p>
+        <p class="value">🔋 Current: <span id="current">--</span> A</p>
+        <p class="value">☀ Energy Today: <span id="energy">--</span> kWh</p>
+        <p class="value">⏱ Timestamp: <span id="time">--</span></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
